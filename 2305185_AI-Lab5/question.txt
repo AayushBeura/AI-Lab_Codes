@@ -1,0 +1,42 @@
+A delivery company wants to send a package from a Warehouse (Start) to a Customer Location (Goal).
+Each location is represented as a node, and the heuristic value represents the estimated straight-line distance to the customer.
+The system must choose the next closest location based only on heuristic values.
+Write a program in Python / C / Java to:
+ 
+Represent the graph using adjacency list
+ 
+Store heuristic values
+ 
+Implement Greedy Best-First Search
+ 
+Display:
+ 
+Expanded nodes
+ 
+Final path from Warehouse to Customer
+ Test Case 1 (Normal Case)
+Input
+Start Node: W
+Goal Node: F
+Expected Output
+Expanded Nodes: W → B → D → F
+ 
+Path Found: W → B → D → F
+ Test Case 2 (Misleading Heuristic Case)
+Change heuristic values:
+
+Node
+
+W A B C D E F
+
+h(n)
+
+8 2 6 1 7 4 0
+ 
+Expected Observation
+Expanded Nodes: W → A → C → F
+Demonstrates how wrong heuristics mislead the search
+ Test Case 3 (No Direct Path Case)
+Remove edge C → F
+Expected Output
+Path Found: W → B → D → F
